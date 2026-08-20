@@ -1,0 +1,40 @@
+:root {
+  --color-ink: #1c2230;
+  --color-slate: #4a5468;
+  --color-mist: #edeff3;
+  --color-paper: #fafaf8;
+  --color-copper: #b5652d;
+  --color-copper-dark: #8f4e20;
+  --color-success: #2e7d5b;
+  --color-danger: #b23a3a;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+/* Visible focus ring everywhere — do not remove for aesthetics. */
+:focus-visible {
+  outline: 2px solid var(--color-copper);
+  outline-offset: 2px;
+}
