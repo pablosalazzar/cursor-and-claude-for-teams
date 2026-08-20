@@ -1,0 +1,75 @@
+.profile {
+  display: flex;
+  gap: var(--space-md);
+  align-items: flex-start;
+  background: var(--color-paper);
+  border: 1px solid var(--color-mist);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+}
+
+.avatar,
+.initials {
+  flex-shrink: 0;
+  width: calc(var(--space-xl) + var(--space-lg));
+  height: calc(var(--space-xl) + var(--space-lg));
+  border-radius: var(--radius-pill);
+}
+
+.avatar {
+  object-fit: cover;
+}
+
+.initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-mist);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.jobTitle {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-slate);
+}
+
+.email {
+  font-size: 14px;
+  color: var(--color-copper);
+  text-decoration: none;
+}
+
+.email:hover {
+  color: var(--color-copper-dark);
+  text-decoration: underline;
+}
+
+.bio {
+  margin: var(--space-sm) 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-slate);
+}
+
+.edit {
+  align-self: flex-start;
+  margin-top: var(--space-sm);
+}
